@@ -10,7 +10,7 @@ Figure 1. Challenges in texture layout control. Given text prompts and bounding 
 
 ## The Overall Framework
 
-<img width="3343" height="1558" alt="Pipeline-1" src="https://github.com/user-attachments/assets/3d2c9463-c155-406c-944d-41bef615c6d8" />
+<img width="3343" height="1558" alt="Pipeline-1" src="https://github.com/user-attachments/assets/47b23635-3c4b-4cb2-b99d-86c480a0b0cb" />
 
 Figure 2. Overall architecture of the proposed LaCoDiff. The proposed framework supports flexible multi-modal input configurations. Users can specify the desired layout by providing either bounding box maps or layout reference images. Conditioned on these layout inputs and textual prompts, the model can generate textures that faithfully align with the specified spatial layouts while achieving consistent binding across multiple semantic attributes described in the text.
 
